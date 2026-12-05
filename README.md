@@ -1,6 +1,14 @@
 ### 👋 Hi, I'm Mihika Negi
 **Aspiring AI/ML & Python Developer** | Building intelligent solutions and turning ideas into impact
 
+**ABOUT ME :**
+
+🔭 Working on Web Development & Data Analysis projects<br>
+🌱 Learning AI, ML & Data Science<br>
+👯 Open to collaborate on Web & Data Science projects<br>
+💬 Ask me about Python, SQL, Excel, Power BI, AI & Development<br>
+📫 Reach me: shubhinegi454@gmail.com
+
 ## Technical Skills
 ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
@@ -15,5 +23,3 @@
 
 ## Expertise
 ![Prompt Engineering](https://img.shields.io/badge/PROMPT_ENGINEERING-10A37F?style=for-the-badge)
-
-📫 Reach me at: shubhinegi454@gmail.com
